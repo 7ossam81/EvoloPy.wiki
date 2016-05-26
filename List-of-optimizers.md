@@ -1,0 +1,30 @@
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l">Abb.</th>
+    <th class="tg-031e">Optimizer<br></th>
+    <th class="tg-031e">Main article<br></th>
+  </tr>
+  <tr>
+    <td class="tg-baqh">GWO<br></td>
+    <td class="tg-031e">Grey Wolf Optimizer</td>
+    <td class="tg-031e">S. Mirjalili, S. M. Mirjalili, A. Lewis, Grey Wolf Optimizer, accepted in Advances in Engineering Software , vol. 69, pp. 46-61, 2014, DOI: http://dx.doi.org/10.1016/j.advengsoft.2013.12.007</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">MVO</td>
+    <td class="tg-031e">Multi-Verse Optimizer</td>
+    <td class="tg-031e">S. M. Mirjalili, A. Hatamlou, " Multi-Verse Optimizer: a nature-inspired algorithm for global optimization " ,Neural Computing and Applications, in press, 2015, DOI: http://dx.doi.org/10.1007/s00521-015-1870-7</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">MFO</td>
+    <td class="tg-yw4l">Moth-flame optimization</td>
+    <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic<br>paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</td>
+  </tr>
+</table>
+
