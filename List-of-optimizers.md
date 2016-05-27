@@ -35,5 +35,10 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
     <td class="tg-yw4l">Whale Optimization Algorithm</td>
     <td class="tg-yw4l">S. Mirjalili, A. Lewis, The Whale Optimization Algorithm, Advances in Engineering Software , in press, 2016, DOI: <a href="http://dx.doi.org/10.1016/j.advengsoft.2016.01.008">http://dx.doi.org/10.1016/j.advengsoft.2016.01.008 </a></td>
   </tr>
+ <tr>
+    <td class="tg-baqh">BAT</td>
+    <td class="tg-yw4l">Whale Optimization Algorithm</td>
+    <td class="tg-yw4l">Yang, Xin-She. "A new metaheuristic bat-inspired algorithm." Nature inspired cooperative strategies for optimization (NICSO 2010). Springer Berlin Heidelberg, 2010. 65-74. <a href="http://dx.doi.org/10.1007/978-3-642-12538-6_6">DOI: http://dx.doi.org/10.1007/978-3-642-12538-6_6</a></td>
+  </tr>
 </table>
 
