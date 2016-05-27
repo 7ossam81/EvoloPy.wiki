@@ -28,7 +28,7 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
   <tr>
     <td class="tg-baqh">MFO</td>
     <td class="tg-yw4l">Moth-flame optimization</td>
-    <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic<br>paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, <a href="http://dx.doi.org/10.1016/j.knosys.2015.07.006">DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</a></td>
+    <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, <a href="http://dx.doi.org/10.1016/j.knosys.2015.07.006">DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</a></td>
   </tr>
 </table>
 
