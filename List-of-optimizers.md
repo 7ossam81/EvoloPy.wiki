@@ -30,5 +30,10 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
     <td class="tg-yw4l">Moth-flame optimization</td>
     <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, <a href="http://dx.doi.org/10.1016/j.knosys.2015.07.006">DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</a></td>
   </tr>
+ <tr>
+    <td class="tg-baqh">WOA</td>
+    <td class="tg-yw4l">Whale Optimization Algorithm</td>
+    <td class="tg-yw4l">S. Mirjalili, A. Lewis, The Whale Optimization Algorithm, Advances in Engineering Software , in press, 2016, DOI: <a href="http://dx.doi.org/10.1016/j.advengsoft.2016.01.008">http://dx.doi.org/10.1016/j.advengsoft.2016.01.008 </a></td>
+  </tr>
 </table>
 
