@@ -40,5 +40,10 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
     <td class="tg-yw4l">Bat Algorithm</td>
     <td class="tg-yw4l">Yang, Xin-She. "A new metaheuristic bat-inspired algorithm." Nature inspired cooperative strategies for optimization (NICSO 2010). Springer Berlin Heidelberg, 2010. 65-74. <a href="http://dx.doi.org/10.1007/978-3-642-12538-6_6">DOI: http://dx.doi.org/10.1007/978-3-642-12538-6_6</a></td>
   </tr>
+<tr>
+    <td class="tg-baqh">CS</td>
+    <td class="tg-yw4l">Cuckoo Search</td>
+    <td class="tg-yw4l">Yang, Xin-She, and Suash Deb. "Cuckoo search via Lévy flights." Nature & Biologically Inspired Computing, 2009. NaBIC 2009. World Congress on. IEEE, 2009. <a href="http://dx.doi.org/10.1109/NABIC.2009.5393690">DOI: http://dx.doi.org/10.1109/NABIC.2009.5393690</a></td>
+  </tr>
 </table>
 
