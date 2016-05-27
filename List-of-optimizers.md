@@ -17,7 +17,7 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
   <tr>
     <td class="tg-baqh">GWO<br></td>
     <td class="tg-031e">Grey Wolf Optimizer</td>
-    <td class="tg-031e">S. Mirjalili, S. M. Mirjalili, A. Lewis, Grey Wolf Optimizer, accepted in Advances in Engineering Software , vol. 69, pp. 46-61, 2014, <a href="http://dx.doi.org/10.1016/j.advengsoft.2013.12.007">DOI</a> </td>
+    <td class="tg-031e">S. Mirjalili, S. M. Mirjalili, A. Lewis, Grey Wolf Optimizer, accepted in Advances in Engineering Software , vol. 69, pp. 46-61, 2014, <a href="http://dx.doi.org/10.1016/j.advengsoft.2013.12.007">DOI:http://dx.doi.org/10.1016/j.advengsoft.2013.12.007</a> </td>
   </tr>
   <tr>
     <td class="tg-baqh">MVO</td>
