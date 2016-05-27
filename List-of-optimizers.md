@@ -5,6 +5,9 @@
 .tg .tg-baqh{text-align:center;vertical-align:top}
 .tg .tg-yw4l{vertical-align:top}
 </style>
+<h3>
+A list of all nature-inspired optimizers implemented in EvoloPy: 
+</h3>
 <table class="tg">
   <tr>
     <th class="tg-yw4l">Abb.</th>
