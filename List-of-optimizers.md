@@ -17,17 +17,18 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
   <tr>
     <td class="tg-baqh">GWO<br></td>
     <td class="tg-031e">Grey Wolf Optimizer</td>
-    <td class="tg-031e">S. Mirjalili, S. M. Mirjalili, A. Lewis, Grey Wolf Optimizer, accepted in Advances in Engineering Software , vol. 69, pp. 46-61, 2014, <a href="http://dx.doi.org/10.1016/j.advengsoft.2013.12.007">DOI:http://dx.doi.org/10.1016/j.advengsoft.2013.12.007</a> </td>
+    <td class="tg-031e">S. Mirjalili, S. M. Mirjalili, A. Lewis, Grey Wolf Optimizer, accepted in Advances in Engineering Software , vol. 69, pp. 46-61, 2014, 
+<a href="http://dx.doi.org/10.1016/j.advengsoft.2013.12.007">DOI:http://dx.doi.org/10.1016/j.advengsoft.2013.12.007</a> </td>
   </tr>
   <tr>
     <td class="tg-baqh">MVO</td>
     <td class="tg-031e">Multi-Verse Optimizer</td>
-    <td class="tg-031e">S. M. Mirjalili, A. Hatamlou, " Multi-Verse Optimizer: a nature-inspired algorithm for global optimization " ,Neural Computing and Applications, in press, 2015, <a href="DOI: http://dx.doi.org/10.1007/s00521-015-1870-7">DOI: http://dx.doi.org/10.1007/s00521-015-1870-7</a></td>
+    <td class="tg-031e">S. M. Mirjalili, A. Hatamlou, " Multi-Verse Optimizer: a nature-inspired algorithm for global optimization " ,Neural Computing and Applications, in press, 2015, <a href="http://dx.doi.org/10.1007/s00521-015-1870-7">DOI: http://dx.doi.org/10.1007/s00521-015-1870-7</a></td>
   </tr>
   <tr>
     <td class="tg-baqh">MFO</td>
     <td class="tg-yw4l">Moth-flame optimization</td>
-    <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic<br>paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, <a href="DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006">DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</a></td>
+    <td class="tg-yw4l">S. Mirjalili, Moth-flame optimization algorithm: A novel nature-inspired heuristic<br>paradigm, Knowledge-based Systems, Volume 89, Pages 229-249, <a href="http://dx.doi.org/10.1016/j.knosys.2015.07.006">DOI: http://dx.doi.org/10.1016/j.knosys.2015.07.006</a></td>
   </tr>
 </table>
 
