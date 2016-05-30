@@ -45,5 +45,10 @@ A list of all nature-inspired optimizers implemented in EvoloPy:
     <td class="tg-yw4l">Cuckoo Search</td>
     <td class="tg-yw4l">Yang, Xin-She, and Suash Deb. "Cuckoo search via Lévy flights." Nature & Biologically Inspired Computing, 2009. NaBIC 2009. World Congress on. IEEE, 2009. <a href="http://dx.doi.org/10.1109/NABIC.2009.5393690">DOI: http://dx.doi.org/10.1109/NABIC.2009.5393690</a></td>
   </tr>
+<tr>
+    <td class="tg-baqh">FFA</td>
+    <td class="tg-yw4l">Firfly Algorithm</td>
+    <td class="tg-yw4l">Yang, Xin-She. "Firefly algorithm, stochastic test functions and design optimisation." International Journal of Bio-Inspired Computation 2.2 (2010): 78-84. <a href="http://dx.doi.org/10.1504/IJBIC.2010.032124">http://dx.doi.org/10.1504/IJBIC.2010.032124</a></td>
+  </tr>
 </table>
 
